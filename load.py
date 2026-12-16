@@ -3,7 +3,7 @@ from sqlalchemy import create_engine
 user='postgres'
 port=54321
 host='localhost'
-password='2424'
+password='inter your password here'
 db_name='fake_store_api'
 
 def load_to_postgres(df,table_name):
